@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-chivo: "Chivo", sans-serif;
+  --color-green: #54e6af;
+  --color-light-blue: #c2cbe5;
+  --color-dark-blue: #2c344b;
+  --color-very-dark-blue: #121725;
+  --color-red: #fb3e3e;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: white;
+  -webkit-box-shadow: 0 0 0 1000px #2c344b inset;
+}

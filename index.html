@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chivo:wght@300;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Pod request access landing page</title>
+  </head>
+  <body
+    class="overflow-x-clip md:relative min-h-screen flex flex-col font-chivo p-9 md:p-11 lg:p-20 bg-[linear-gradient(hsla(224,35%,11%,0.9),hsla(224,35%,11%,0.9)),url(./assets/mobile/image-host.jpg)] bg-no-repeat bg-cover md:bg-[url(./assets/tablet/image-host.jpg)] md:bg-very-dark-blue md:bg-size-[60%_85%] md:bg-position-[top_right] lg:bg-[url(./assets/desktop/image-host.jpg)] lg:bg-position-[center_right] lg:bg-size-[auto_auto]"
+  >
+    <img
+      src="./assets/desktop/bg-pattern-dots.svg"
+      alt=""
+      class="hidden md:block md:absolute md:right-0 md:bottom-[10%] md:translate-x-[50%] lg:translate-x-0"
+    />
+    <main class="flex-1">
+      <img
+        src="./assets/desktop/logo.svg"
+        alt="Pod"
+        class="mx-auto mt-16 md:mx-0"
+      />
+      <div
+        class="md:mt-26 md:mb-24 lg:mb-14 md:flex md:flex-col md:bg-very-dark-blue md:pt-22 md:pr-16 md:max-w-xl lg:max-w-2xl"
+      >
+        <h1
+          class="font-light text-[2rem] md:text-5xl leading-[1.2] uppercase text-white text-center md:text-left mt-14 md:mt-0 md:max-w-md lg:max-w-2xl"
+        >
+          <span class="text-green">Publish your podcasts</span> everywhere.
+        </h1>
+        <p
+          class="text-light-blue text-center md:text-left text-sm md:text-lg font-light mt-4 md:mt-6 md:max-w-md"
+        >
+          Upload your audio to Pod with a single click. We’ll then distribute
+          your podcast to Spotify, Apple Podcasts, Google Podcasts, Pocket Casts
+          and more!
+        </p>
+        <div
+          class="md:order-last flex items-center justify-between gap-4 md:gap-10 mt-10"
+        >
+          <a
+            href="#"
+            class="opacity-60 duration-300 ease-in-out hover:opacity-100 focus-visible:outline-3 outline-offset-6 outline-white"
+            ><img src="./assets/desktop/spotify.svg" alt="Spotify"
+          /></a>
+          <a
+            href="#"
+            class="opacity-60 duration-300 ease-in-out hover:opacity-100 focus-visible:outline-3 outline-offset-6 outline-white"
+            ><img src="./assets/desktop/apple-podcast.svg" alt="Apple podcast"
+          /></a>
+          <a
+            href="#"
+            class="opacity-60 duration-300 ease-in-out hover:opacity-100 focus-visible:outline-3 outline-offset-6 outline-white"
+            ><img
+              src="./assets/desktop/google-podcasts.svg"
+              alt="Google podcasts"
+          /></a>
+          <a
+            href="#"
+            class="opacity-60 duration-300 ease-in-out hover:opacity-100 focus-visible:outline-3 outline-offset-6 outline-white"
+            ><img src="./assets/desktop/pocket-casts.svg" alt="Pocket casts"
+          /></a>
+        </div>
+        <form class="mt-10 pb-25 md:pb-0 md:max-w-md">
+          <label for="email-address" class="sr-only">Email address</label>
+          <div class="md:relative">
+            <input
+              type="email"
+              id="email-address"
+              name="emailAddress"
+              placeholder="Email address"
+              aria-describedby="error-msg"
+              required
+              class="bg-dark-blue w-full text-white text-sm placeholder:opacity-60 font-bold pl-8 py-4 rounded-4xl focus-visible:outline-2 focus-visible:outline-green aria-invalid:outline-2 aria-invalid:outline-red"
+            />
+            <button
+              type="submit"
+              class="bg-green text-very-dark-blue text-sm font-bold w-full md:w-2/5 py-4 md:py-3 rounded-4xl mt-2 md:mt-0 md:absolute md:right-1 md:top-1/2 md:translate-y-[-50%] cursor-pointer transition-[background-color] duration-300 ease-in-out hover:bg-[hsl(157,74%,85%)] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-green"
+            >
+              Request access
+            </button>
+          </div>
+          <p
+            id="error-msg"
+            aria-live="polite"
+            class="text-xs text-red text-center md:text-left font-bold mt-2 md:pl-8"
+          ></p>
+        </form>
+      </div>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
