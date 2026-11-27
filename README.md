@@ -18,8 +18,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here]()
-- Live Site URL: [Add live site URL here]()
+- Solution URL: [Repo-link](https://github.com/ahmedattlam10/Pod-request-access-landing-page)
+- Live Site URL: [Demo-link](https://pod-request-access-landing-page-neon.vercel.app/)
 
 ### Built with
 
